@@ -14,7 +14,7 @@ describe("sampleContentProvider", () => {
     expect(sampleContentProvider.getContent("does-not-exist")).toBeNull();
   });
   it("catalog items carry no body", () => {
-    const item = sampleContentProvider.listCatalog()[0] as Record<string, unknown>;
+    const item = sampleContentProvider.listCatalog()[0] as unknown as Record<string, unknown>;
     expect(item.body).toBeUndefined();
   });
 });
