@@ -4,7 +4,9 @@
   "description": "Open MCP server gating content & tools behind x402 stablecoin micropayments — pluggable content providers and payment networks (Base + GOAT).",
   "license": "MIT",
   "type": "module",
-  "exports": { ".": "./src/index.ts" },
+  "exports": {
+    ".": "./src/index.ts"
+  },
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest",
@@ -21,6 +23,7 @@
   },
   "devDependencies": {
     "@types/node": "^20",
+    "@types/react": "19.2.17",
     "next": "16.2.6",
     "tsx": "^4.22.4",
     "typescript": "^5",
