@@ -1,0 +1,29 @@
+{
+  "name": "citely-x402",
+  "version": "0.1.0",
+  "description": "Open MCP server gating content & tools behind x402 stablecoin micropayments — pluggable content providers and payment networks (Base + GOAT).",
+  "license": "MIT",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "example": "next dev example --port 3402"
+  },
+  "dependencies": {
+    "@coinbase/x402": "^2.1.0",
+    "@x402/core": "^2.14.0",
+    "@x402/evm": "^2.14.0",
+    "mcp-handler": "^1.1.0",
+    "viem": "^2.51.3",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "next": "16.2.6",
+    "tsx": "^4.22.4",
+    "typescript": "^5",
+    "vitest": "^4.1.7"
+  }
+}

@@ -1,0 +1,4 @@
+allowBuilds:
+  '@coinbase/x402': true
+  esbuild: true
+  sharp: true
