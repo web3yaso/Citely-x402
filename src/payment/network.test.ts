@@ -3,7 +3,7 @@ import { selectNetwork } from "./select";
 
 describe("selectNetwork", () => {
   it("maps X402_NETWORK to the right CAIP-2 chain", () => {
-    expect(selectNetwork({ X402_NETWORK: "base-sepolia" } as NodeJS.ProcessEnv).caip2).toBe(
+    expect(selectNetwork({ X402_NETWORK: "base-sepolia" } as unknown as NodeJS.ProcessEnv).caip2).toBe(
       "eip155:84532",
     );
     expect(
@@ -22,12 +22,12 @@ describe("selectNetwork", () => {
     ).toBe("eip155:48816");
   });
   it("throws a clear error when GOAT env is missing", () => {
-    expect(() => selectNetwork({ X402_NETWORK: "goat-mainnet" } as NodeJS.ProcessEnv)).toThrow(
+    expect(() => selectNetwork({ X402_NETWORK: "goat-mainnet" } as unknown as NodeJS.ProcessEnv)).toThrow(
       /GOAT_FACILITATOR_URL/,
     );
   });
   it("rejects an unknown network", () => {
-    expect(() => selectNetwork({ X402_NETWORK: "solana" } as NodeJS.ProcessEnv)).toThrow(
+    expect(() => selectNetwork({ X402_NETWORK: "solana" } as unknown as NodeJS.ProcessEnv)).toThrow(
       /unknown X402_NETWORK/,
     );
   });
